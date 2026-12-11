@@ -8,7 +8,7 @@ import TheNavbar from "@/components/TheNavbar.vue"
     <RouterView :key="$route.fullPath" />
   </main>
   <footer class="app-footer container">
-    Gym log · Frontendové technológie
+    Gym log © Palatický Filip
   </footer>
 </template>
 
