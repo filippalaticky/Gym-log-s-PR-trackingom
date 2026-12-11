@@ -10,14 +10,6 @@ Webová aplikácia na evidenciu tréningov – zapisuješ cviky, série a váhy 
 - Vite, ESLint + eslint-plugin-vue
 - dáta sa ukladajú do localStorage
 
-## Spustenie
-
-```bash
-npm install
-npm run dev      # vývojový server
-npm run build    # produkčný build do dist/
-npm run lint     # kontrola kódu
-```
 
 ## Stránky (routes)
 
@@ -65,6 +57,4 @@ src/
 
 PR = vyššia maximálna váha než v predchádzajúcich tréningoch daného cviku. Odhad 1RM sa počíta Epleyho vzorcom `váha × (1 + opakovania / 30)`.
 
-## Nasadenie na GitHub Pages
 
-V repozitári je workflow `.github/workflows/deploy.yml`. Stačí v *Settings → Pages → Source* zvoliť **GitHub Actions** a pushnúť do `main`.
